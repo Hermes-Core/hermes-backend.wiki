@@ -10,7 +10,7 @@ O Hermes é um sistema desenvolvido para resolver a falha de comunicação entre
 * **Curso:** Análise e Desenvolvimento de Sistemas (UFCA)
 * **Polo:** Várzea Alegre/CE
 
-## 👥 Equipe 28
+## 👥 Time 1
 * Antonio Airlon da Silva Filho
 * Antonio Lucas da Costa Pereira
 * Everton Lucas Fernandes
